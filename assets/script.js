@@ -97,7 +97,7 @@ function typeEffect() {
 typeEffect();
 
 
-<<<<<<< HEAD
+
 /* =========================================================
    MOBILE NAVIGATION
 ========================================================= */
@@ -140,6 +140,18 @@ if (
         }
     );
 
+    document.addEventListener(
+        "keydown",
+        function (event) {
+            if (event.key === "Escape") {
+                mobileNav.classList.remove("open");
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.innerHTML =
+                    '<i class="fa-solid fa-bars"></i>';
+            }
+        }
+    );
+
     document.querySelectorAll(
         ".nav-link"
     ).forEach(
@@ -167,8 +179,7 @@ if (
 }
 
 
-=======
->>>>>>> a7b6379434df15b2758de5e98aff5effafe7c529
+
 
 /* =========================================================
    ACTIVE NAVIGATION
@@ -262,8 +273,6 @@ if (year) {
 
 
 /* =========================================================
-<<<<<<< HEAD
-=======
    CONTACT FORM
 ========================================================= */
 
@@ -272,15 +281,11 @@ const contactForm =
         "contactForm"
     );
 
-
 if (contactForm) {
-
     contactForm.addEventListener(
         "submit",
         function (event) {
-
             event.preventDefault();
-
 
             const name =
                 document
@@ -288,13 +293,11 @@ if (contactForm) {
                     .value
                     .trim();
 
-
             const email =
                 document
                     .getElementById("email")
                     .value
                     .trim();
-
 
             const message =
                 document
@@ -302,57 +305,33 @@ if (contactForm) {
                     .value
                     .trim();
 
-
-            /* -------------------------------------------------
-               Email subject
-            ------------------------------------------------- */
+            if (!name || !email || !message) {
+                return;
+            }
 
             const subject =
                 encodeURIComponent(
-                    "Portfolio Contact from " +
-                    name
+                    "Portfolio Contact from " + name
                 );
-
-
-            /* -------------------------------------------------
-               Email body
-            ------------------------------------------------- */
 
             const body =
                 encodeURIComponent(
-
-                    "Name: " +
-                    name +
-
-                    "\nEmail: " +
-                    email +
-
-                    "\n\nMessage:\n" +
-                    message
-
+                    "Name: " + name +
+                    "\nEmail: " + email +
+                    "\n\nMessage:\n" + message
                 );
-
-
-            /* -------------------------------------------------
-               Open user's email client
-            ------------------------------------------------- */
 
             window.location.href =
                 "mailto:muhammedshaahid1234@gmail.com" +
-                "?subject=" +
-                subject +
-                "&body=" +
-                body;
-
+                "?subject=" + subject +
+                "&body=" + body;
         }
     );
-
 }
 
 
 
 /* =========================================================
->>>>>>> a7b6379434df15b2758de5e98aff5effafe7c529
    SCROLL REVEAL
 ========================================================= */
 
