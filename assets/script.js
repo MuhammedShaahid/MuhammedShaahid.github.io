@@ -97,6 +97,7 @@ function typeEffect() {
 typeEffect();
 
 
+<<<<<<< HEAD
 /* =========================================================
    MOBILE NAVIGATION
 ========================================================= */
@@ -166,6 +167,8 @@ if (
 }
 
 
+=======
+>>>>>>> a7b6379434df15b2758de5e98aff5effafe7c529
 
 /* =========================================================
    ACTIVE NAVIGATION
@@ -259,6 +262,97 @@ if (year) {
 
 
 /* =========================================================
+<<<<<<< HEAD
+=======
+   CONTACT FORM
+========================================================= */
+
+const contactForm =
+    document.getElementById(
+        "contactForm"
+    );
+
+
+if (contactForm) {
+
+    contactForm.addEventListener(
+        "submit",
+        function (event) {
+
+            event.preventDefault();
+
+
+            const name =
+                document
+                    .getElementById("name")
+                    .value
+                    .trim();
+
+
+            const email =
+                document
+                    .getElementById("email")
+                    .value
+                    .trim();
+
+
+            const message =
+                document
+                    .getElementById("message")
+                    .value
+                    .trim();
+
+
+            /* -------------------------------------------------
+               Email subject
+            ------------------------------------------------- */
+
+            const subject =
+                encodeURIComponent(
+                    "Portfolio Contact from " +
+                    name
+                );
+
+
+            /* -------------------------------------------------
+               Email body
+            ------------------------------------------------- */
+
+            const body =
+                encodeURIComponent(
+
+                    "Name: " +
+                    name +
+
+                    "\nEmail: " +
+                    email +
+
+                    "\n\nMessage:\n" +
+                    message
+
+                );
+
+
+            /* -------------------------------------------------
+               Open user's email client
+            ------------------------------------------------- */
+
+            window.location.href =
+                "mailto:muhammedshaahid1234@gmail.com" +
+                "?subject=" +
+                subject +
+                "&body=" +
+                body;
+
+        }
+    );
+
+}
+
+
+
+/* =========================================================
+>>>>>>> a7b6379434df15b2758de5e98aff5effafe7c529
    SCROLL REVEAL
 ========================================================= */
 
